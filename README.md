@@ -79,3 +79,4 @@ src/
 
 Stack : **Vite 6 + React 18 + Tailwind CSS v4** (dark par défaut, toggle clair), icônes `lucide-react`. Aucune lib de routage ni de graphique — tout est en CSS.
 # ged-intelligent-frontend
+# ged-intelligent-frontend
